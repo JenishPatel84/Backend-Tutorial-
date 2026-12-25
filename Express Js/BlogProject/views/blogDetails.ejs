@@ -1,0 +1,16 @@
+<%- include('partials/header') %>
+<article class="blog-detail">
+    <p class="eyebrow">Blog post</p>
+    <h1><%= blog.title %></h1>
+    <p class="detail-author"><b>Author:</b> <%= blog.author %></p>
+    <p class="detail-content"><%= blog.content %></p>
+
+    <% if(blog.author === 'Admin') { %>
+        <p class="admin-note">Admin Access: you can edit and delete this blog.</p>
+    <% } else { %>
+        <p class="regular-note">Regular User Access</p>
+    <% } %>
+
+    <a class="back-link" href="/blogs">Back to all blogs</a>
+</article>
+<%- include('partials/footer') %>

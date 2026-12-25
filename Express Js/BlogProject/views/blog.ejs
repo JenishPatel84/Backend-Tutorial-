@@ -1,0 +1,30 @@
+<%- include('partials/header') %>
+    <div class="page-heading">
+        <div>
+            <p class="eyebrow">Latest posts</p>
+            <h1>All Blogs</h1>
+        </div>
+        <a class="button" href="/add-blog">Write a blog</a>
+    </div>
+
+    <div class="blog-grid">
+        <% blogs.forEach(blog=> { %>
+            <article class="blog-card">
+                <a class="blog-title" href="/blogs/<%= blog.id %>">
+                    <%= blog.title %>
+                </a>
+                <p class="blog-author">by <strong>
+                    <%= blog.author %>
+                </strong></p>
+                <% if(blog.author==='Admin' ) { %>
+                    <div class="card-actions">
+                        <span class="admin-badge">Admin</span>
+                        <form action="/delete/<%= blog.id %>" method="post">
+                            <button class="delete-button" type="submit">Delete</button>
+                        </form>
+                    </div>
+                <% } %>
+            </article>
+        <% }) %>
+    </div>
+<%- include('partials/footer') %>
