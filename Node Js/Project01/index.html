@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 01</title>
+</head>
+<body>
+    <h1>Project 01</h1><br><br>
+
+    <button id="getUsers">Get User</button>
+    <ul id="userList"></ul>
+</body>
+<script>
+    document.getElementById('getUsers')
+        .addEventListener('click', async () => {
+            try {
+                const response = await fetch('http://localhost:5501/users');
+
+                if (!response.ok) {
+                    throw new Error(`Request failed with status ${response.status}`);
+                }
+
+                const users = await response.json();
+                const list = document.getElementById('userList');
+                list.innerHTML = "";
+
+                users.forEach(user => {
+                    const li = document.createElement('li');
+                    li.textContent = user.name;
+                    list.appendChild(li);
+                });
+            } catch (error) {
+                console.error('Unable to load users:', error);
+            }
+        })
+</script>
+</html>

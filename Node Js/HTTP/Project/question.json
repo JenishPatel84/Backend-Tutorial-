@@ -1,0 +1,42 @@
+[
+    {
+        "question": "Who was named Player of the Tournament in the 2026 T20 World Cup?",
+        "options": [
+            "A. Jasprit Bumrah",
+            "B. Finn Allen",
+            "C. Sanju Samson",
+            "D. Varun Chakravarthy"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "What score did India make batting first in the 2026 T20 World Cup final?",
+        "options": [
+            "A. 205/5",
+            "B. 225/6",
+            "C. 255/5",
+            "D. 275/4"
+        ],
+        "answer": "C"
+    },
+    {
+        "question": "Which team did India defeat in the 2026 T20 World Cup semi-final?",
+        "options": [
+            "A. England",
+            "B. South Africa",
+            "C. Pakistan",
+            "D. Australia"
+        ],
+        "answer": "A"
+    },
+    {
+        "question": "How many times had India won the Men's T20 World Cup after their 2026 victory?",
+        "options": [
+            "A. One time",
+            "B. Two times",
+            "C. Three times",
+            "D. Four times"
+        ],
+        "answer": "C"
+    }
+]
